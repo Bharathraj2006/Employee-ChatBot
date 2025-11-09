@@ -17,8 +17,8 @@ Built using **FastAPI** (backend) and **Streamlit** (frontend).
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/<your-username>/ai-chatbot.git
-cd ai-chatbot
+git clone https://github.com/Bharathraj2006/Employee-ChatBot.git
+cd Employee-ChatBot
 ```
 
 ### 2. Create a virtual environment
